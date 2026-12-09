@@ -27,7 +27,7 @@ Add a dependency to the [manifest](https://learn.microsoft.com/en-us/powershell/
 ```powershell
 @{
   RequiredModules = @(
-    @{ ModuleName = "Belin.FSharp"; ModuleVersion = "11.0.101" }
+    @{ ModuleName = "Belin.FSharp"; ModuleVersion = "11.0.102" }
   )
 }
 ```
