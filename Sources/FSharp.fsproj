@@ -4,7 +4,7 @@
 		<Copyright>© Cédric Belin</Copyright>
 		<Description>FSharp.Core redistributables from F#, for PowerShell modules.</Description>
 		<Product>FSharp.Core for PowerShell</Product>
-		<Version>11.0.101</Version>
+		<Version>11.0.102</Version>
 	</PropertyGroup>
 
 	<PropertyGroup>
@@ -23,7 +23,7 @@
 
 	<ItemGroup>
 		<InternalsVisibleTo Include="$(AssemblyName).Tests" />
-		<PackageReference Update="FSharp.Core" Version="11.0.101" />
+		<PackageReference Update="FSharp.Core" Version="11.0.102" />
 		<PackageReference Include="System.Management.Automation" Version="7.7.0" />
 	</ItemGroup>
 
