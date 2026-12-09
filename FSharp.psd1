@@ -1,6 +1,6 @@
 @{
 	DefaultCommandPrefix = "FSharp"
-	ModuleVersion = "11.0.101"
+	ModuleVersion = "11.0.102"
 	PowerShellVersion = "7.7"
 	RootModule = "Binaries/Belin.FSharp.dll"
 
